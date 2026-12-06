@@ -27,6 +27,14 @@ streamlit run main.py
 
 Streamlit prints a local URL (usually `http://localhost:8501`). Open it in a browser and upload the workbook.
 
+## Run as a command-line tool
+
+```bash
+python rx_diversity_agent.py "sample input.xlsx"
+```
+
+The CLI prompts for the time window, optional checkpoint/TU filters, and carrier selection, then writes a timestamped Excel workbook and PNG chart(s).
+
 ## Deploy on Streamlit Community Cloud
 
 1. Push `main.py`, `requirements.txt`, and this `README.md` to the root of a GitHub repository.
